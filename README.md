@@ -6,9 +6,15 @@
 
 ## Get Feather 0.144.13 · Public Beta
 
+**[↓ Download Feather for Windows (64-bit)](https://github.com/bochkov1986/Feather-Photos-Manager-Releases/releases/download/v0.144.13/FeatherPhotosManager_Setup_0.144.13_Public_Beta.exe)**
+
+This beta installer is unsigned. Windows may show **Unknown publisher**. You can compare the download’s SHA-256 with [Setup.sha256](https://github.com/bochkov1986/Feather-Photos-Manager-Releases/releases/download/v0.144.13/Setup.sha256).
+
+Run the installer and open Feather from the Start menu. Choose your language and review the five documents. If you agree, select both checkboxes and continue.
+
 **Already using 0.144.12?** Open **Settings → Check for updates** and choose **Update now**. Feather will restart. You don't need a GitHub account or token.
 
-**Installing for the first time?** The Windows installer is not available on this release yet. The `.fpu` file updates 0.144.12 only. GitHub’s *Source code* archives cannot install Feather.
+The `.fpu` file updates 0.144.12 only. GitHub’s *Source code* archives cannot install Feather.
 
 ![Feather workspace with a sample account, September 4–6 selected and a local Photos folder](https://github.com/user-attachments/assets/ef132de2-ced3-4016-ada5-6abf3420939b)
 
