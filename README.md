@@ -8,7 +8,7 @@
 
 **[↓ Download Feather for Windows (64-bit)](https://github.com/bochkov1986/Feather-Photos-Manager-Releases/releases/download/v0.144.13/FeatherPhotosManager_Setup_0.144.13_Public_Beta.exe)**
 
-This beta installer is unsigned. Windows may show **Unknown publisher**. You can compare the download’s SHA-256 with [Setup.sha256](https://github.com/bochkov1986/Feather-Photos-Manager-Releases/releases/download/v0.144.13/Setup.sha256).
+\* **First download** — Microsoft Edge may say the installer “isn’t commonly downloaded” and ask you to confirm whether to keep it. This beta is unsigned, so Windows may also show **Unknown publisher**. Before opening the file, compare its SHA-256 with [Setup.sha256](https://github.com/bochkov1986/Feather-Photos-Manager-Releases/releases/download/v0.144.13/Setup.sha256).
 
 Run the installer and open Feather from the Start menu. Choose your language and review the five documents. If you agree, select both checkboxes and continue.
 
