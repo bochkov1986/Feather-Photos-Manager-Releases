@@ -10,7 +10,7 @@
 
 <p><a href="https://github.com/bochkov1986/Feather-Photos-Manager-Releases/releases/download/v0.144.13/FeatherPhotosManager_Setup_0.144.13_Public_Beta.exe"><strong>הורדת נוצה לווינדוס (64 סיביות)</strong></a></p>
 
-<p>קובץ ההתקנה של גרסת הבטא אינו חתום. ייתכן שווינדוס יציג אזהרה על מפרסם לא ידוע. אפשר להשוות את ערך הגיבוב של הקובץ שהורדתם לערך שבקובץ <a href="https://github.com/bochkov1986/Feather-Photos-Manager-Releases/releases/download/v0.144.13/Setup.sha256">Setup.sha256</a>.</p>
+<p><strong>* בהורדה הראשונה</strong> ייתכן שדפדפן <span dir="ltr">Microsoft Edge</span> יציין שהקובץ אינו מורד לעיתים קרובות ויבקש מכם לאשר את שמירתו. קובץ ההתקנה של גרסת הבטא אינו חתום, ולכן ייתכן שווינדוס יציג גם אזהרה על מפרסם לא ידוע. לפני פתיחת הקובץ השוו את ערך ה־<span dir="ltr">SHA-256</span> שלו לערך שבקובץ <a href="https://github.com/bochkov1986/Feather-Photos-Manager-Releases/releases/download/v0.144.13/Setup.sha256">Setup.sha256</a>.</p>
 
 <p>הפעילו את קובץ ההתקנה ופתחו את נוצה מתפריט התחל. בחרו שפה וקראו את חמשת המסמכים. אם אתם מסכימים, סמנו את שתי התיבות והמשיכו.</p>
 
